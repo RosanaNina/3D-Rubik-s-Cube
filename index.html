@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>3D Rubik's Cube</title>
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">3D Rubik's Cube</h1>
+
+        <div class="cube-container" id="cube-container">
+            <div class="cube">
+                <div class="face front">
+                    <div class="square white"></div>
+                    <div class="square white"></div>
+                    <div class="square white"></div>
+                    <div class="square white"></div>
+                    <div class="square white"></div>
+                    <div class="square white"></div>
+                    <div class="square white"></div>
+                    <div class="square white"></div>
+                    <div class="square white"></div>
+                </div>
+
+                <div class="face back">
+                    <div class="square yellow"></div>
+                    <div class="square yellow"></div>
+                    <div class="square yellow"></div>
+                    <div class="square yellow"></div>
+                    <div class="square yellow"></div>
+                    <div class="square yellow"></div>
+                    <div class="square yellow"></div>
+                    <div class="square yellow"></div>
+                    <div class="square yellow"></div>
+                </div>
+
+                <div class="face right">
+                    <div class="square red"></div>
+                    <div class="square red"></div>
+                    <div class="square red"></div>
+                    <div class="square red"></div>
+                    <div class="square red"></div>
+                    <div class="square red"></div>
+                    <div class="square red"></div>
+                    <div class="square red"></div>
+                    <div class="square red"></div>
+                </div>
+
+                <div class="face left">
+                    <div class="square orange"></div>
+                    <div class="square orange"></div>
+                    <div class="square orange"></div>
+                    <div class="square orange"></div>
+                    <div class="square orange"></div>
+                    <div class="square orange"></div>
+                    <div class="square orange"></div>
+                    <div class="square orange"></div>
+                    <div class="square orange"></div>
+                </div>
+
+                <div class="face top">
+                    <div class="square blue"></div>
+                    <div class="square blue"></div>
+                    <div class="square blue"></div>
+                    <div class="square blue"></div>
+                    <div class="square blue"></div>
+                    <div class="square blue"></div>
+                    <div class="square blue"></div>
+                    <div class="square blue"></div>
+                    <div class="square blue"></div>
+                </div>
+
+                <div class="face bottom">
+                    <div class="square green"></div>
+                    <div class="square green"></div>
+                    <div class="square green"></div>
+                    <div class="square green"></div>
+                    <div class="square green"></div>
+                    <div class="square green"></div>
+                    <div class="square green"></div>
+                    <div class="square green"></div>
+                    <div class="square green"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="control-btn" onclick="pauseAnimation()">Pause</button>
+            <button class="control-btn" onclick="playAnimation()">Play</button>
+            <button class="control-btn" onclick="reseteCube()">Reset</button>
+            <button id="rotateButton" class="control-btn">Girar 360°</button>
+        </div>
+
+        <div class="info">
+            <p>Passe o mouse sobre o cubo para pausar a rotação</p>
+            <p>Clique em quadrados individuais para interação</p>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
